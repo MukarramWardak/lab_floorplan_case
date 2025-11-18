@@ -1,0 +1,28 @@
+Installation Instructions for Detectron2 on Windows
+===================================================
+
+Detectron2 requires manual installation on Windows. Choose one of these methods:
+
+METHOD 1: Install from pre-built wheels (Recommended for Windows)
+------------------------------------------------------------------
+# For CUDA 11.8 + PyTorch 2.4:
+python -m pip install detectron2 -f https://dl.fbaipublicfiles.com/detectron2/wheels/cu118/torch2.4/index.html
+
+# For CPU only:
+python -m pip install detectron2 -f https://dl.fbaipublicfiles.com/detectron2/wheels/cpu/torch2.4/index.html
+
+
+METHOD 2: Build from source
+----------------------------
+# Requires Visual Studio C++ Build Tools
+pip install git+https://github.com/facebookresearch/detectron2.git
+
+
+METHOD 3: Use detectron2-windows (unofficial fork)
+---------------------------------------------------
+pip install detectron2-windows
+
+
+After installation, verify:
+---------------------------
+python -c "import detectron2; print(detectron2.__version__)"

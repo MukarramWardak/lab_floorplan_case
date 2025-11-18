@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Models and weights
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# Detectron2 (cloned locally)
+detectron2/
+
+# API Keys (important!)
+*.env
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated images
+generated_*.png
+output_*.png
+*_decorated.*
+
+# Data files
+*.jpg
+*.jpeg
+*.png
+!example_floorplan.jpg

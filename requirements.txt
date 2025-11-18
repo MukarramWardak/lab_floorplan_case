@@ -1,0 +1,9 @@
+torch
+torchvision
+opencv-python
+pillow
+pdf2image
+numpy
+pywin32
+pycocotools
+# detectron2 - install separately (see install_detectron2.txt)
